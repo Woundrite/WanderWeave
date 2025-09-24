@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1758544567501",
+    "username": "adam",
+    "email": "adam@foobar.com",
+    "password": "a2d679bed5c2f57e3540f88caa01d559c26a0df07df451b9d099d0a84bd5cf05",
+    "createdAt": "2025-09-22T12:36:07.505Z"
+  },
+  {
+    "id": "1758622184446",
+    "username": "koala",
+    "email": "koala@foobar.com",
+    "password": "cbc2531cb31252f02c2b580f42fe8283ac6777e60f39276ad6ab198891830f29",
+    "createdAt": "2025-09-23T10:09:44.447Z"
+  },
+  {
+    "id": "1758629845862",
+    "username": "gaurtav",
+    "email": "bansof@gmail.com",
+    "password": "0e9c294d006d13acec647c451d066eb95fdfeac0ffa511831ab08861d7609fb0",
+    "createdAt": "2025-09-23T12:17:25.867Z"
+  },
+  {
+    "id": "1758633275930",
+    "username": "gaurtav123",
+    "email": "adam123@foobar.com",
+    "password": "0e9c294d006d13acec647c451d066eb95fdfeac0ffa511831ab08861d7609fb0",
+    "createdAt": "2025-09-23T13:14:35.937Z"
+  },
+  {
+    "id": "1758637872001",
+    "username": "newUser",
+    "email": "new@gmail.com",
+    "password": "5ee10ce471e2e018793800a5878a75b2f0950336ed743b48dd7fbdfc7efc7dff",
+    "createdAt": "2025-09-23T14:31:12.001Z"
+  },
+  {
+    "id": "1758644678951",
+    "username": "Nikhil",
+    "email": "nikhil@gmail.com",
+    "password": "3bd7a09d7d94ef76138247a3eab59978e13843728e126827febbad432457956b",
+    "createdAt": "2025-09-23T16:24:38.953Z"
+  }
+]

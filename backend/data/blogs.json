@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1758558859567",
+    "title": "world is in a hello",
+    "category": "adventure",
+    "destination": "world is in a hello",
+    "content": "world is in a hello",
+    "tags": [
+      "adventure",
+      "hello",
+      "world"
+    ],
+    "authorId": "1758544567501",
+    "userId": "1758544567501",
+    "featured": false,
+    "createdAt": "2025-09-22T16:34:19.567Z"
+  },
+  {
+    "id": "1758603590948",
+    "title": "dzvb ",
+    "destination": "xvb ",
+    "duration": 1,
+    "price": 12,
+    "description": "advf4afv",
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "asdvav",
+        "activities": "sfdm v"
+      }
+    ],
+    "inclusions": [
+      "dzjfcvbnbse"
+    ],
+    "exclusions": [
+      "mnxckvs"
+    ],
+    "userId": "1758544567501",
+    "featured": false,
+    "createdAt": "2025-09-23T04:59:50.948Z"
+  }
+]

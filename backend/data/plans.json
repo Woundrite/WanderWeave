@@ -1,0 +1,40 @@
+[
+  {
+    "id": "1758603678043",
+    "title": "asdfasdfaszfdg\r\n--",
+    "destination": "dsfbdvb",
+    "duration": 1,
+    "price": 123,
+    "description": "zdfb",
+    "itinerary": [
+      {
+        "title": "asdgaf",
+        "activities": "asdf42wr"
+      }
+    ],
+    "inclusions": "cvbbd\r\nsdf",
+    "exclusions": "dvndgbh",
+    "userId": "1758544567501",
+    "createdAt": "2025-09-23T05:01:18.043Z",
+    "notes": "",
+    "thumbnail": "/uploads/1758620689347-AWS Certificate IntelliPAT.png",
+    "updatedAt": "2025-09-23T09:44:49.352Z"
+  },
+  {
+    "id": "1758644825312",
+    "title": "new Plan",
+    "destination": "hawaii",
+    "duration": 1,
+    "price": 120,
+    "description": "Hello Hawaii!!!",
+    "itinerary": [],
+    "inclusions": [
+      "Food, Hotel, travel expenses, etc."
+    ],
+    "exclusions": [
+      "fast pass, beach equipment"
+    ],
+    "userId": "1758629845862",
+    "createdAt": "2025-09-23T16:27:05.312Z"
+  }
+]

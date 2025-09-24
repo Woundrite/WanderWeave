@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>WanderWeave - Your Travel Community</title>
+	<script src="https://cdn.tailwindcss.com"></script>
+	<link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+	<link rel="stylesheet" href="css/style.css">
+	<script>
+		tailwind.config = {
+			theme: {
+				extend: {}
+			}
+		}
+	</script>
+</head>
+
+<body class="bg-[#f0f0ff]">
+	<header class="fixed w-full bg-white/90 backdrop-blur-sm shadow-sm z-50">
+		<nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+			<div class="flex items-center">
+				<h1 class="text-2xl font-bold text-[#6842f0]">
+					WanderWeave
+				</h1>
+			</div>
+			<div class="nav-links space-x-6">
+				<a href="index.html" class="text-gray-700 hover:text-[#6842f0] font-medium">Home</a>
+				<a href="blogs.html" class="text-gray-700 hover:text-[#6842f0] font-medium">Blogs</a>
+				<a href="travel-plans.html" class="text-gray-700 hover:text-[#6842f0] font-medium">Travel Plans</a>
+				<a href="login.html" class="auth-link" id="loginBtn">Login</a>
+				<a href="signup.html" class="auth-link" id="signupBtn">Sign Up</a>
+			</div>
+		</nav>
+	</header>
+
+	<main>
+		<!-- Hero Section with Creative SVG Design -->
+		<section class="relative min-h-screen pt-20 overflow-hidden bg-gradient-to-br from-indigo-50 to-purple-50">
+			<!-- Abstract SVG Background Pattern -->
+			<div class="absolute inset-0 z-0 opacity-70">
+				<svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+					<defs>
+						<pattern id="dots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+							<circle cx="12" cy="12" r="1.5" fill="#6842f0" opacity="0.2" />
+						</pattern>
+						<linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+							<stop offset="0%" stop-color="#6842f0" stop-opacity="0.1" />
+							<stop offset="100%" stop-color="#8e6dfb" stop-opacity="0.05" />
+						</linearGradient>
+					</defs>
+					<rect width="100%" height="100%" fill="url(#dots)" />
+
+					<!-- Abstract SVG shapes -->
+					<circle cx="90%" cy="20%" r="120" fill="url(#grad1)" />
+					<circle cx="10%" cy="80%" r="80" fill="url(#grad1)" />
+					<path d="M0,100 Q400,150 800,100 T1600,100 V300 H0 Z" fill="#6842f0" opacity="0.03" />
+				</svg>
+			</div>
+
+			<!-- Decorative SVG Travel Elements -->
+			<div class="absolute right-0 top-1/4 z-0" aria-hidden="true">
+				<svg width="350" height="350" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"
+					class="opacity-80">
+					<!-- Compass -->
+					<circle cx="50" cy="50" r="30" fill="none" stroke="#6842f0" stroke-width="1" stroke-opacity="0.3" />
+					<circle cx="50" cy="50" r="2" fill="#6842f0" fill-opacity="0.3" />
+					<path d="M50,20 L50,30" stroke="#6842f0" stroke-width="1.5" stroke-opacity="0.3" />
+					<path d="M50,70 L50,80" stroke="#6842f0" stroke-width="1.5" stroke-opacity="0.3" />
+					<path d="M20,50 L30,50" stroke="#6842f0" stroke-width="1.5" stroke-opacity="0.3" />
+					<path d="M70,50 L80,50" stroke="#6842f0" stroke-width="1.5" stroke-opacity="0.3" />
+
+					<!-- North marker -->
+					<path d="M50,50 L40,30" stroke="#6842f0" stroke-width="1.5" fill="none" stroke-opacity="0.5" />
+					<path d="M50,50 L60,70" stroke="#6842f0" stroke-width="1.5" fill="none" stroke-opacity="0.5" />
+				</svg>
+			</div>
+
+			<div class="absolute left-10 bottom-20 z-0" aria-hidden="true">
+				<svg width="200" height="200" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"
+					class="opacity-60">
+					<!-- Simplified World Map Outline -->
+					<path
+						d="M20,40 Q30,38 40,42 Q50,46 60,40 Q70,35 80,45 Q90,55 85,65 Q80,75 70,70 Q60,65 50,70 Q40,75 30,65 Q20,55 20,40 Z"
+						fill="none" stroke="#6842f0" stroke-width="1" stroke-opacity="0.3" />
+					<!-- Route Line -->
+					<path d="M30,50 Q45,35 55,55 Q65,75 80,60" fill="none" stroke="#6842f0" stroke-width="1"
+						stroke-dasharray="2,2" stroke-opacity="0.5" />
+					<!-- Destination Markers -->
+					<circle cx="30" cy="50" r="1.5" fill="#6842f0" fill-opacity="0.7" />
+					<circle cx="55" cy="55" r="1.5" fill="#6842f0" fill-opacity="0.7" />
+					<circle cx="80" cy="60" r="1.5" fill="#6842f0" fill-opacity="0.7" />
+				</svg>
+			</div>
+
+			<!-- Main Content -->
+			<div class="container mx-auto px-4 h-full flex items-center relative z-10">
+				<div class="grid grid-cols-1 lg:grid-cols-5 gap-12 items-center pt-12 pb-16">
+					<!-- Text Content (3 columns) -->
+					<div data-aos="fade-right" class="space-y-8 lg:col-span-3">
+						<h1 class="text-6xl font-bold leading-tight">
+							<span class="bg-clip-text text-transparent bg-gradient-to-r from-indigo-600 to-purple-600">
+								Share Your Journey, Inspire Others
+							</span>
+						</h1>
+						<p class="text-xl text-gray-600">
+							Join our vibrant community of passionate travelers. Share your stories, create custom travel
+							plans, and inspire others to explore the world.
+						</p>
+						<div class="flex flex-wrap gap-4">
+							<a href="signup.html"
+								class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white px-8 py-3 rounded-full font-semibold hover:shadow-lg transform hover:-translate-y-0.5 transition-all">
+								Get Started
+							</a>
+							<a href="blogs.html"
+								class="bg-white text-indigo-600 px-8 py-3 rounded-full font-semibold border-2 border-indigo-600 hover:bg-indigo-50 transition-colors">
+								Explore Stories
+							</a>
+						</div>
+					</div>
+
+					<!-- Decorative SVG Illustration (2 columns) -->
+					<div data-aos="fade-left" class="relative lg:col-span-2">
+						<!-- Abstract Background Shape -->
+						<div
+							class="absolute -right-20 -top-20 w-80 h-80 rounded-full bg-gradient-to-br from-indigo-600/10 to-purple-600/10 animate-pulse">
+						</div>
+
+						<!-- Travel SVG Illustration -->
+						<svg viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg"
+							class="w-full h-auto relative z-10">
+							<!-- Background Elements -->
+							<path d="M100,300 Q250,250 400,300" fill="none" stroke="#6842f0" stroke-width="1"
+								stroke-opacity="0.2" />
+							<path d="M100,320 Q250,270 400,320" fill="none" stroke="#6842f0" stroke-width="1"
+								stroke-opacity="0.2" />
+
+							<!-- Simplified Globe -->
+							<circle cx="250" cy="200" r="120" fill="none" stroke="#6842f0" stroke-width="2"
+								stroke-opacity="0.7" />
+							<!-- Latitude Lines -->
+							<path d="M130,200 L370,200" stroke="#6842f0" stroke-width="1" stroke-opacity="0.4" />
+							<path d="M134,160 L366,160" stroke="#6842f0" stroke-width="1" stroke-opacity="0.3" />
+							<path d="M134,240 L366,240" stroke="#6842f0" stroke-width="1" stroke-opacity="0.3" />
+							<path d="M145,120 L355,120" stroke="#6842f0" stroke-width="1" stroke-opacity="0.2" />
+							<path d="M145,280 L355,280" stroke="#6842f0" stroke-width="1" stroke-opacity="0.2" />
+
+							<!-- Longitude Lines -->
+							<path d="M250,80 L250,320" stroke="#6842f0" stroke-width="1" stroke-opacity="0.4" />
+							<path d="M190,89 C190,150 190,250 190,311" stroke="#6842f0" stroke-width="1"
+								stroke-opacity="0.3" />
+							<path d="M310,89 C310,150 310,250 310,311" stroke="#6842f0" stroke-width="1"
+								stroke-opacity="0.3" />
+
+							<!-- Continents (simplified) -->
+							<path
+								d="M200,140 Q220,130 240,150 Q260,165 280,150 Q290,140 310,150 Q315,170 295,185 Q275,195 255,180 Q235,165 220,170 Q205,175 200,160 Q195,150 200,140Z"
+								fill="#6842f0" fill-opacity="0.2" stroke="#6842f0" stroke-width="1" />
+							<path
+								d="M190,230 Q200,220 220,225 Q240,230 250,220 Q260,215 270,230 Q280,245 270,255 Q250,265 230,260 Q210,255 190,245 Q185,235 190,230Z"
+								fill="#6842f0" fill-opacity="0.2" stroke="#6842f0" stroke-width="1" />
+
+							<!-- Travel Route -->
+							<path d="M220,160 Q250,190 260,170 Q270,150 290,160" fill="none" stroke="#FF5757"
+								stroke-width="2" stroke-dasharray="5,3" />
+							<path d="M210,240 Q230,220 250,230 Q270,240 280,230" fill="none" stroke="#FF5757"
+								stroke-width="2" stroke-dasharray="5,3" />
+
+							<!-- Location Pins -->
+							<circle cx="220" cy="160" r="5" fill="#FF5757" />
+							<circle cx="290" cy="160" r="5" fill="#FF5757" />
+							<circle cx="210" cy="240" r="5" fill="#FF5757" />
+							<circle cx="280" cy="230" r="5" fill="#FF5757" />
+
+							<!-- Airplane -->
+							<path d="M400,100 L420,90 L430,90 L425,100 L430,110 L420,110 L400,100Z" fill="#6842f0"
+								fill-opacity="0.7" />
+							<path d="M396,100 L400,95 L400,105 L396,100Z" fill="#6842f0" fill-opacity="0.7" />
+
+							<!-- Animated Dashed Path for Airplane -->
+							<path d="M180,100 Q250,50 350,100" fill="none" stroke="#6842f0" stroke-width="1.5"
+								stroke-dasharray="5,3" stroke-opacity="0.7">
+								<animate attributeName="stroke-dashoffset" from="0" to="16" dur="3s"
+									repeatCount="indefinite" />
+							</path>
+						</svg>
+					</div>
+				</div>
+			</div>
+
+			<!-- Bottom Wave Decoration -->
+			<div class="absolute bottom-0 left-0 right-0">
+				<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" class="w-full">
+					<path fill="#ffffff" fill-opacity="1"
+						d="M0,64L60,80C120,96,240,128,360,128C480,128,600,96,720,80C840,64,960,64,1080,64C1200,64,1320,64,1380,64L1440,64L1440,120L1380,120C1320,120,1200,120,1080,120C960,120,840,120,720,120C600,120,480,120,360,120C240,120,120,120,60,120L0,120Z">
+					</path>
+				</svg>
+			</div>
+		</section>
+
+		<!-- Features Section -->
+		<section class="py-24 bg-white relative overflow-hidden">
+			<div class="absolute inset-0 bg-gradient-to-br from-indigo-600/5 to-purple-600/5"></div>
+			<div class="container mx-auto px-4">
+				<div class="max-w-3xl mx-auto text-center mb-16" data-aos="fade-up">
+					<h2 class="text-4xl font-bold text-gray-900 mb-4">Why Choose WanderWeave?</h2>
+					<p class="text-xl text-gray-600">Discover a platform that brings together travelers, storytellers,
+						and
+						adventure seekers.</p>
+				</div>
+
+				<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+					<div class="bg-white p-8 rounded-2xl shadow-lg" data-aos="fade-up" data-aos-delay="100">
+						<div class="w-14 h-14 bg-indigo-600/10 rounded-xl flex items-center justify-center mb-6">
+							<svg class="w-8 h-8 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+									d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z">
+								</path>
+							</svg>
+						</div>
+						<h3 class="text-xl font-bold text-gray-900 mb-3">Share Your Stories</h3>
+						<p class="text-gray-600">Create engaging travel blogs with rich content, photos, and personal
+							experiences that inspire others.</p>
+					</div>
+
+					<div class="bg-white p-8 rounded-2xl shadow-lg" data-aos="fade-up" data-aos-delay="200">
+						<div class="w-14 h-14 bg-purple-600/10 rounded-xl flex items-center justify-center mb-6">
+							<svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+									d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7">
+								</path>
+							</svg>
+						</div>
+						<h3 class="text-xl font-bold text-gray-900 mb-3">Plan Your Adventures</h3>
+						<p class="text-gray-600">Create and share detailed travel itineraries, complete with
+							recommendations and insider tips.</p>
+					</div>
+
+					<div class="bg-white p-8 rounded-2xl shadow-lg" data-aos="fade-up" data-aos-delay="300">
+						<div class="w-14 h-14 bg-indigo-600/10 rounded-xl flex items-center justify-center mb-6">
+							<svg class="w-8 h-8 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+									d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z">
+								</path>
+							</svg>
+						</div>
+						<h3 class="text-xl font-bold text-gray-900 mb-3">Connect with Travelers</h3>
+						<p class="text-gray-600">Join a community of like-minded travelers, share experiences, and make
+							connections worldwide.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Featured Stories Section with Diagonal Design
+		<section class="py-24 relative overflow-hidden">
+			<div class="absolute inset-0 bg-gradient-to-br from-indigo-600/5 to-purple-600/5 transform -skew-y-6"></div>
+			<div class="container mx-auto px-4 relative">
+				<div class="text-center mb-16" data-aos="fade-up">
+					<h2 class="text-4xl font-bold text-gray-900 mb-4">Featured Stories</h2>
+					<p class="text-xl text-gray-600">Discover inspiring travel tales from our community</p>
+				</div>
+
+				<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="featuredBlogs">
+					</!-- Blog posts will be dynamically loaded here /0-/->
+		</div>
+		</div>
+		</section> -->
+
+		<!-- Popular Travel Plans Section -->
+		<section class="py-24 bg-white relative overflow-hidden">
+			<div class="absolute inset-0 bg-gradient-to-br from-purple-600/5 to-indigo-600/5"></div>
+			<div class="container mx-auto px-4">
+				<div class="text-center mb-16" data-aos="fade-up">
+					<h2 class="text-4xl font-bold text-gray-900 mb-4">Popular Travel Plans</h2>
+					<p class="text-xl text-gray-600">Explore curated itineraries from experienced travelers</p>
+				</div>
+
+				<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="popularPlans">
+					<!-- Travel plans will be dynamically loaded here -->
+				</div>
+			</div>
+		</section>
+
+		<!-- Call to Action Section -->
+		<section class="py-24 bg-gradient-to-br from-indigo-600 to-purple-600 relative overflow-hidden">
+			<div class="absolute inset-0 bg-hero-pattern opacity-10"></div>
+			<div class="container mx-auto px-4 text-center text-white relative">
+				<div class="max-w-3xl mx-auto" data-aos="fade-up">
+					<h2 class="text-4xl font-bold mb-6">Ready to Start Your Journey?</h2>
+					<p class="text-xl mb-8 text-white/90">Join WanderWeave today and become part of a growing community
+						of
+						travelers sharing their stories and experiences.</p>
+					<div class="flex flex-wrap justify-center gap-4">
+						<a href="signup.html"
+							class="bg-white text-indigo-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition-colors">
+							Create Account
+						</a>
+						<a href="blogs.html"
+							class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white/10 transition-colors">
+							Browse Stories
+						</a>
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="bg-gray-900 text-white">
+		<div class="container mx-auto py-12 px-4">
+			<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+				<div>
+					<h3
+						class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-indigo-400 to-purple-400 mb-4">
+						WanderWeave</h3>
+					<p class="text-gray-400">Your community for travel stories and custom itineraries</p>
+				</div>
+				<div>
+					<h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+					<ul class="space-y-2">
+						<li><a href="blogs.html" class="text-gray-400 hover:text-white transition-colors">Travel
+								Blogs</a>
+						</li>
+						<li><a href="travel-plans.html" class="text-gray-400 hover:text-white transition-colors">Travel
+								Plans</a></li>
+						<li><a href="about.html" class="text-gray-400 hover:text-white transition-colors">About Us</a>
+						</li>
+					</ul>
+				</div>
+				<div>
+					<h4 class="text-lg font-semibold mb-4">Support</h4>
+					<ul class="space-y-2">
+						<li><a href="contact.html" class="text-gray-400 hover:text-white transition-colors">Contact</a>
+						</li>
+						<li><a href="faq.html" class="text-gray-400 hover:text-white transition-colors">FAQ</a></li>
+						<li><a href="terms.html" class="text-gray-400 hover:text-white transition-colors">Terms of
+								Service</a></li>
+					</ul>
+				</div>
+				<div>
+					<h4 class="text-lg font-semibold mb-4">Connect With Us</h4>
+					<div class="flex space-x-4">
+						<a href="#" class="text-gray-400 hover:text-white transition-colors">
+							<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+								<path
+									d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z">
+								</path>
+							</svg>
+						</a>
+						<a href="#" class="text-gray-400 hover:text-white transition-colors">
+							<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+								<path
+									d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z">
+								</path>
+							</svg>
+						</a>
+						<a href="#" class="text-gray-400 hover:text-white transition-colors">
+							<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+								<path
+									d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z">
+								</path>
+							</svg>
+						</a>
+					</div>
+				</div>
+			</div>
+			<div class="border-t border-gray-800 mt-12 pt-8 text-center">
+				<p class="text-gray-400">&copy; 2025 WanderWeave. All rights reserved.</p>
+			</div>
+		</div>
+	</footer>
+
+	<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+	<script>
+		AOS.init({
+			duration: 800,
+			once: true
+		});
+	</script>
+	<script src="js/auth.js"></script>
+	<script src="js/main.js" type="module"></script>
+</body>
+
+</html>
